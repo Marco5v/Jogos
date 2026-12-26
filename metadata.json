@@ -1,0 +1,6 @@
+{
+  "name": "Dupla Diária",
+  "description": "Web app multiplayer de jogos rápidos para casais e amigos com sala online, presença em tempo real e Ranking Diário.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
